@@ -1,0 +1,30 @@
+Set-Location "C:\Users\SHRESTH PANIGRAHI\Desktop\langs\bob-scout"
+
+@'
+# Secrets & credentials
+.env
+service_account.json
+*.pem
+*.key
+
+# Instagram sessions & exported cookies
+ig_session/
+ig_session_termux/
+ig_state.json
+
+# Local DB, logs, temp images & archives
+bob_scout.db
+*.db-journal
+*.db-wal
+scout.log
+tmp_posters/
+*.zip
+
+# Local Task Scheduler script (contains absolute local paths)
+run_biweekly.bat
+
+# Python / virtual environments
+.venv/
+__pycache__/
+*.pyc
+'@ | Set-Content -Encoding utf8 .gitignore

@@ -1,0 +1,10 @@
+@'
+playwright
+python-dotenv
+google-genai
+pydantic
+pillow
+gspread
+google-auth
+google-api-python-client
+'@ | Set-Content -Encoding utf8 requirements.txt
