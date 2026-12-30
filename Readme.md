@@ -1,4 +1,4 @@
-@'
+
 # bob-scout
 
 Automated Instagram scout for discovering college **Battle of Bands** competitions across Mumbai and Navi Mumbai, extracting structured event details with the Gemini API, syncing leads to Google Sheets and Google Calendar, and handling follow-up DMs and replies.
